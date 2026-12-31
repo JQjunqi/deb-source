@@ -5,8 +5,8 @@ Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: JQ的deb源。JS插件先天弱势，等完整版吧。无所吊谓。
-Date: Thu, 31 Dec 2026 19:09:34 +0000
+Description: 无所屌谓
+Date: Thu, 31 Dec 2026 19:46:02 +0000
 MD5Sum:
  d41d8cd98f00b204e9800998ecf8427e 0 Packages
  4a4dd3598707603b3f76a2378a4504aa 20 Packages.gz
